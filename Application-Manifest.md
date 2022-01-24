@@ -1,4 +1,5 @@
 Each application requires a manifest so the mod knows the details of the application.
+## Example manifest file
 
     {
       "name": "Example Application",
