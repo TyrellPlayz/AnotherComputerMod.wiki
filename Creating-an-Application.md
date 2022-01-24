@@ -1,6 +1,9 @@
 An Application is a type of window content that handles layers.
 
 ## Creating an application class
+You just need to extend Application to create an application class.
+
+See [Application](https://github.com/TyrellPlayz/AnotherComputerMod/wiki/Application) for more details or see apps already within the mod.
 
 ### Example
 
@@ -38,25 +41,21 @@ An Application is a type of window content that handles layers.
 See [Application Manifest](https://github.com/TyrellPlayz/AnotherComputerMod/wiki/Application-Manifest)
 
 ## Registering an application
-You register an application as an ApplicartionType
+You register an application as an ApplicationType like you would a block or item. All that is required is a registry name and the applications class. NOTE: DeferredRegister does not work
 
 ### Example
 
-    public class ModApplicatioonTypes {
+    public class ModApplicationTypes {
     
         private static final List<ApplicationType<?>> TYPES = new ArrayList<>();
     
-        public static ApplicationType<SettingsApplication> EXAMPLE = register("example_app", SettingsApplication.class);
+        public static ApplicationType<SettingsApplication> EXAMPLE_APP = register("example_mod:example_application", ExampleApplication.class);
     
         private static <T extends Application> ApplicationType<T> register(String id, Class<T> applicationClass) {
             ApplicationType<T> applicationType = new ApplicationType<>(applicationClass);
-            applicationType.setRegistryName(modLoc(id));
+            applicationType.setRegistryName(new ResourceLocation(id));
             TYPES.add(applicationType);
             return applicationType;
-        }
-    
-        private static ResourceLocation modLoc(String name) {
-            return new ResourceLocation(TechCraft.MOD_ID,name);
         }
     
         @SubscribeEvent
