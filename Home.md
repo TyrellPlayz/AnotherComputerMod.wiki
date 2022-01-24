@@ -1,1 +1,1 @@
-Welcome to the AnotherComputerMod wiki!
+Welcome to the Another Computer Mod wiki!
