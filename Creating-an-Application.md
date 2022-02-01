@@ -49,7 +49,7 @@ You register an application as an ApplicationType like you would a block or item
     
         private static final List<ApplicationType<?>> TYPES = new ArrayList<>();
     
-        public static ApplicationType<SettingsApplication> EXAMPLE_APP = register("example_mod:example_application", ExampleApplication.class);
+        public static ApplicationType<ExampleApplication> EXAMPLE_APP = register("example_mod:example_application", ExampleApplication.class);
     
         private static <T extends Application> ApplicationType<T> register(String id, Class<T> applicationClass) {
             ApplicationType<T> applicationType = new ApplicationType<>(applicationClass);
