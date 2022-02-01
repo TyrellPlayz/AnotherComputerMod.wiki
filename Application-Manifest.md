@@ -1,10 +1,10 @@
 Each application requires a manifest so the mod knows the details of the application.
 
-The file must be named "manifest.json" and placed in the data folder under "app/appliation_id"
+The file must be a JSON file named the same as your applications registry name ("application_name.json") and placed in the data folder under "apps"
 
-### Example
+### Example Path
 
-    data/example_mod/app/example_application/manifest.json
+    data/example_mod/apps/example_application.json
 
 ## Example manifest file
 
